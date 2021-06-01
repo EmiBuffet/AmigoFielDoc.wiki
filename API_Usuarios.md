@@ -64,9 +64,9 @@ Si las credenciales son validas devuelve los datos, roles y el Token. Ejemplo:
 El Token expira cada 10 minutos (se puede modificar)  
 
 **API para obtener datos del usuario logeado**  
-Método: GET
+Método: GET  
 URL: user/me  
-Esta API, como cualquier otra del backend se consume enviándole la request con el header Authorization que tendría el valor "_Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUz8_"   
+Esta Api, como cualquier otra del backend se consume enviándole la request con el header Authorization que tendría el valor "_Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUz8_"   
 No se le envía nada en el body.   
 Si el token tiene algún problema (esta vacío, tiene mal la firma, esta expirado, etc.)
 ```json
