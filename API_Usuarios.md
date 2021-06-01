@@ -31,7 +31,7 @@ Ejemplo de error en el backend, por ejemplo si se ingresa mal la contraseña:
 ```
 **API para login de un usuario**  
 Método: POST  
-URL: auth/login
+URL: auth/login  
 Body:
 ```json
 {
@@ -47,7 +47,7 @@ Si no encuentra el usuario devuelve un error así:
     "mensaje": "Bad credentials"
 }
 ```
-Si las credenciales son validas devuelve los datas, roles y el Token. Ejemplo:
+Si las credenciales son validas devuelve los datos, roles y el Token. Ejemplo:
 ```json
 {
     "username": "juan02",
@@ -65,10 +65,10 @@ El Token expira cada 10 minutos (se puede modificar)
 
 **API para obtener datos del usuario logeado**  
 Método: GET
-URL: user/me
-Esta API, como cualquier otra del backen se consume enviándole la request con el header Authorization que tendría el valor "_Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUz8_"   
-No se le envia nada en el body.  
-Si el token tiene algún problema (esta vacio, tiene mal la firma, esta expirado, etc)
+URL: user/me  
+Esta API, como cualquier otra del backend se consume enviándole la request con el header Authorization que tendría el valor "_Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUz8_"   
+No se le envía nada en el body.   
+Si el token tiene algún problema (esta vacío, tiene mal la firma, esta expirado, etc.)
 ```json
 {
     "estado": "UNAUTHORIZED",
