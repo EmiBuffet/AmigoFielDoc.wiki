@@ -18,7 +18,7 @@ Body:
     "password2": "contra31"
 }
 ``` 
-Si se registra bien devuelve 200 OK, con los mismos datos (se registra con el rol USER por defecto)
+Si se registra bien devuelve 200 OK, con los mismos datos (se registra con el rol USER por defecto)  
 
 Ejemplo de error en el backend, por ejemplo si se ingresa mal la contraseña:  
 ```json
@@ -61,13 +61,13 @@ Si las credenciales son validas devuelve los datas, roles y el Token. Ejemplo:
 }
 ```
 
-El Token expira cada 10 minutos (se puede modificar)
+El Token expira cada 10 minutos (se puede modificar)  
 
 **API para obtener datos del usuario logeado**  
 Método: GET
 URL: user/me
 Esta API, como cualquier otra del backen se consume enviándole la request con el header Authorization que tendría el valor "_Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUz8_"   
-No se le envia nada en el body.
+No se le envia nada en el body.  
 Si el token tiene algún problema (esta vacio, tiene mal la firma, esta expirado, etc)
 ```json
 {
